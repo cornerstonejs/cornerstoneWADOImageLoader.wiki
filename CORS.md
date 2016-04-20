@@ -2,9 +2,9 @@ CORS or [Cross Origin Resource Sharing](https://en.wikipedia.org/wiki/Cross-orig
 
 To identify if this is the problem, check your browser console for a console warning related to CORS.  
 
-Workarounds:
+How to fix:
 
 1. Add support for CORS to your WADO server
 2. Run a CORS Proxy
-3. Start your web browser with CORS disabled
-4. Run your web app from your WADO Server
+3. Run your web app from your WADO Server
+4. Start your web browser with CORS disabled
