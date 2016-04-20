@@ -1,8 +1,8 @@
-Having trouble getting images to display?  It is probably one of the following issues:
+Having trouble getting images to display?  It is probably one of the following issues (in order of probability):
 
 * [CORS](CORS)
-* [Server returning bad response](serverBadResponse)
 * [Wrong URI](wrongUri)
+* [Server returning bad response](serverBadResponse)
 * [Invalid DICOM File](invalidDICOMFile)
 * [Unsupported transfer syntax](unsupportedTransferSytnax)
 * [Bug in cornerstone](bugInCornerstone)
