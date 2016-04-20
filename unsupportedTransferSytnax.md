@@ -1,0 +1,1 @@
+Cornerstone supports most but not all transfer syntaxes.  The list of supported transfer syntaxes can be found [here](https://github.com/chafey/cornerstoneWADOImageLoader/blob/master/docs/TransferSyntaxes.md).  If you attempt to load an image with an unsupported transfer syntax, you should see a message in your console.
