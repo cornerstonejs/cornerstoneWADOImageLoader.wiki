@@ -7,4 +7,4 @@ If you get such an error for JPEG2000, you probably forgot to load the JPEG2000 
 Note that JPEG 2000 support is not complete and some images will not decode properly and may even generate an error.  You can determine that this is the issue by converting the image to an uncompressed transfer syntax and see if it loads.  There are various tools you can use to convert transfer syntaxes - specifically:
 
 * DCMTK's [dcmconv](http://support.dcmtk.org/docs/dcmconv.html)
-* [Horos](https://www.horosproject.org/)
+* [Horos](https://www.horosproject.org/) - add image, right click it and choose "Decompress DICOM Files"
